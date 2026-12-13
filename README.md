@@ -95,6 +95,7 @@
 | [Stripe Atlas](https://stripe.com/atlas) | Global entity incorporation + $100k partner credits बंडल |
 | [Notion for Startups](https://www.notion.so/startups) | Startups के लिए 3 से 6 महीने तक Free Plus Plan + Unlimited AI |
 | [NVIDIA Inception](https://www.nvidia.com/en-us/startups/) | AI/Deep-tech startups के लिए compute, hardware discount और DLI credits |
+| [Creditable Startup Credit Checker](https://creditable.vc/startup-credit-checker) | छह प्रोग्राम की पात्रता की शर्तें देखें और बिना साइन अप किए आवेदन की चेकलिस्ट डाउनलोड करें। |
 | [GitHub for Startups](https://github.com/enterprise/startups) | 20 seats तक GitHub Enterprise बिल्कुल मुफ़्त (12 महीने) |
 | [Razorpay Rize](https://razorpay.com/rize/) | भारत-केंद्रित incorporation, banking, payout setup और ₹50L+ partner benefits |
 
